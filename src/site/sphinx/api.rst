@@ -12,8 +12,9 @@ Each directory entry consists of a channel name, an arbitrary set of properties 
 Each of these elements has an owner group, which can be set by the user that created the element.
 All names and values are strings.
 Channel names are case sensitive, as record names are in Channel Access and pvAccess, so ``abc`` and ``ABC`` are two channels.
-Tags, property names, and owner (group) names are case insensitive.
-A search for channels ignores case, so ``~name=abc`` finds both.
+Tag names are case sensitive as well, so ``beam`` and ``BEAM`` are two tags.
+Property names and owner (group) names are case insensitive.
+A search for channels ignores case, so ``~name=abc`` finds both channels, and ``~tag=beam`` finds the channels with either tag.
 
 
 Service Type
